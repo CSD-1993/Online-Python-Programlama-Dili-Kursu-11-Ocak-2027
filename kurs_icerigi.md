@@ -1,4 +1,4 @@
-# Online Python Programlama Dili Kursu (160 saat)
+# Online Python Programlama Dili Kursu (90 saat)
 
 * __Temel Kavramlar__
   * Programlama Dillerinin Tarihsel Gelişimi

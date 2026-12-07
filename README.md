@@ -1,7 +1,7 @@
-# Online Python Programlama Dili Kursu - 7 Aralık 2026
+# Online Python Programlama Dili Kursu - 11 Ocak 2027
 
 + Kurs [`C ve Sistem Programcıları Derneği`](http://www.csystem.org/) tarafından __"Sistem Bilgisayar"__ iş birliği ile düzenlenmektedir.
-+ Kurs __7 Aralık 2026__ tarihinde başlayacaktır.
++ Kurs __11 Ocak 2027__ tarihinde başlayacaktır.
 + Kurs eğitmeni __Kaan Aslan__'dır.
 + __Kurs gerçek zamanlıdır.__ Önceden kayıt edilmiş derslerin izlenmesi biçiminde değildir. Öğrenciler ders sırasında eğitmene soru sorabilirler.
 + Toplam kurs süresi  __160__ saattir. 
